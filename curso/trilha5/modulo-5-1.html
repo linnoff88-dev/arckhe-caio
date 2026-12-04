@@ -4,111 +4,83 @@
 <title>5.1 Marketing AI-native | CAIO 2030</title>
 <script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#FACC15',dark:{900:'#111827',800:'#1f2937',700:'#374151',600:'#4b5563'}}}}}</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link href="../shared.css" rel="stylesheet">
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 </head><body class="bg-dark-900 text-neutral-100 min-h-screen">
 
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">ê°Å¸Â§Â­</span><span class="font-bold text-lg hidden sm:inline">CAIO 2030</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Realidade</span></a><a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Caminhos</span></a><a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a><a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Marketing</span></a><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Playbooks</span></a><a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">12 sem</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">🧭</span><span class="font-bold text-lg hidden sm:inline">CAIO 2030</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-caio" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Realidade</span></a><a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Caminhos</span></a><a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a><a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Marketing</span></a><a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Playbooks</span></a><a href="../trilha6/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition-colors"><span class="sm:hidden">T6</span><span class="hidden sm:inline">12 sem</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></button></div></div></div></nav>
 
-<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4"><div class="flex items-center space-x-2 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-teal-400">InêÂ­cio</a><span>/</span><a href="index.html" class="hover:text-teal-400">Trilha 5</a><span>/</span><span class="text-teal-400">MêÂ³dulo 5.1</span></div></nav>
+<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4"><div class="flex items-center space-x-2 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-teal-400">Início</a><span>/</span><a href="index.html" class="hover:text-teal-400">Trilha 5</a><span>/</span><span class="text-teal-400">Módulo 5.1</span></div></nav>
 
-<header class="bg-gradient-to-br from-teal-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><span class="inline-block px-3 py-1 bg-teal-500/20 text-teal-400 text-xs font-semibold rounded-full mb-4">MêâDULO 5.1</span><h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ£ Marketing AI-native</h1><p class="text-lg text-neutral-400 max-w-3xl">FunêÂ§êÂ£o com maior adoêÂ§êÂ£o atual. Cuidado: hype alto, fundamentaêÂ§êÂ£o baixa. Aqui o que funciona em CMO sêÂ©rio ê¢â¬â nêÂ£o em escola de "growth hacker".</p></div></header>
+<header class="bg-gradient-to-br from-teal-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><span class="inline-block px-3 py-1 bg-teal-500/20 text-teal-400 text-xs font-semibold rounded-full mb-4">MÓDULO 5.1</span><h1 class="text-3xl sm:text-4xl font-bold mb-4">📣 Marketing AI-native</h1><p class="text-lg text-neutral-400 max-w-3xl">Função com maior adoção atual. Cuidado: hype alto, fundamentação baixa. Aqui o que funciona em CMO sério — não em escola de "growth hacker".</p></div></header>
 
 <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 
-<section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">ê¢ÅÂê¯Â¸Â ConteêÂºdo em escala com qualidade</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Pipeline editorial: <strong class="text-teal-400">Briefing humano ê¢â â rascunho IA ê¢â â ediêÂ§êÂ£o humana ê¢â â publicaêÂ§êÂ£o</strong>. Escala 5-10x sem virar fazenda de spam.</p>
-<div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-teal-400 mb-3">Caso: HubSpot</h3><p class="text-neutral-300 text-sm">Publica ~300 artigos/mêÂªs com 12 editores + IA. Antes: 80 artigos com 18 editores. 4x output com menos gente. Editorial humano permanece ê¢â¬â IA êÂ© assistente.</p></div></section>
+<section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">✍️ Conteúdo em escala com qualidade</h2></div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Pipeline editorial: <strong class="text-teal-400">Briefing humano → rascunho IA → edição humana → publicação</strong>. Escala 5-10x sem virar fazenda de spam.</p>
+<div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-teal-400 mb-3">Caso: HubSpot</h3><p class="text-neutral-300 text-sm">Publica ~300 artigos/mês com 12 editores + IA. Antes: 80 artigos com 18 editores. 4x output com menos gente. Editorial humano permanece — IA é assistente.</p></div></section>
 
-<section id="topico-2" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ SegmentaêÂ§êÂ£o dinêÂ¢mica</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">IA gera segmento em tempo real baseado em comportamento. <strong class="text-teal-400">NêÂ£o "persona A vs B" estêÂ¡tica</strong>. Resultado: micro-segmentaêÂ§êÂ£o com mesma estrutura operacional.</p>
+<section id="topico-2" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">🎯 Segmentação dinâmica</h2></div>
+<p class="text-neutral-300 mb-6 leading-relaxed">IA gera segmento em tempo real baseado em comportamento. <strong class="text-teal-400">Não "persona A vs B" estática</strong>. Resultado: micro-segmentação com mesma estrutura operacional.</p>
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-teal-400 mb-3">Como funciona</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>ê¢â¬Â¢ Captura sinais comportamentais (cliques, tempo, sequêÂªncia)</li>
-<li>ê¢â¬Â¢ Embedding gera vetor de cada usuêÂ¡rio</li>
-<li>ê¢â¬Â¢ Clustering em tempo real cria 50-100 micro-segmentos</li>
-<li>ê¢â¬Â¢ ConteêÂºdo se adapta automaticamente</li>
-<li>ê¢â¬Â¢ Persona estêÂ¡tica morreu em CMO sêÂªnior 2026</li>
+<li>• Captura sinais comportamentais (cliques, tempo, sequência)</li>
+<li>• Embedding gera vetor de cada usuário</li>
+<li>• Clustering em tempo real cria 50-100 micro-segmentos</li>
+<li>• Conteúdo se adapta automaticamente</li>
+<li>• Persona estática morreu em CMO sênior 2026</li>
 </ul></div></section>
 
-<section id="topico-3" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">ê°Å¸Å½Â¨ Criativo com guard-rail de marca</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Caso Coca-Cola "Create Real Magic": <strong class="text-teal-400">130k peêÂ§as geradas, 35% reduêÂ§êÂ£o de custo de campanha</strong>. UGC com guidelines.</p>
-<div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-teal-400 mb-3">Guard-rail prêÂ¡tico</h3>
+<section id="topico-3" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🎨 Criativo com guard-rail de marca</h2></div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Caso Coca-Cola "Create Real Magic": <strong class="text-teal-400">130k peças geradas, 35% redução de custo de campanha</strong>. UGC com guidelines.</p>
+<div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-teal-400 mb-3">Guard-rail prático</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>ê¢â¬Â¢ Style guide formalizado em prompt</li>
-<li>ê¢â¬Â¢ Whitelist de elementos visuais permitidos</li>
-<li>ê¢â¬Â¢ Filtro automêÂ¡tico de output violando guidelines</li>
-<li>ê¢â¬Â¢ Review humano em peêÂ§a finalista</li>
-<li>ê¢â¬Â¢ Sem guard-rail = pesadelo de marca</li>
+<li>• Style guide formalizado em prompt</li>
+<li>• Whitelist de elementos visuais permitidos</li>
+<li>• Filtro automático de output violando guidelines</li>
+<li>• Review humano em peça finalista</li>
+<li>• Sem guard-rail = pesadelo de marca</li>
 </ul></div></section>
 
-<section id="topico-4" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold">ê°Å¸âÅ  AnêÂ¡lise de campanha com IA</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Upload de dashboards ê¢â â IA gera narrativa: <strong class="text-teal-400">o que funcionou, hipêÂ³tese de causa, prêÂ³ximo experimento</strong>. NêÂ£o substitui analyst ê¢â¬â acelera.</p>
+<section id="topico-4" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold">📊 Análise de campanha com IA</h2></div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Upload de dashboards → IA gera narrativa: <strong class="text-teal-400">o que funcionou, hipótese de causa, próximo experimento</strong>. Não substitui analyst — acelera.</p>
 <div class="bg-gradient-to-br from-teal-900/30 to-dark-800 rounded-xl border border-teal-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-teal-400 mb-3">Tempo gasto em "explicar dado"</h3>
-<p class="text-neutral-300 text-sm">êâ° altamente automatizêÂ¡vel. Tempo gasto em hipotetizar êÂ© humano. Resultado: analyst libera 60% pra trabalho criativo + estratêÂ©gico. Mesma headcount, output 2x.</p></div></section>
+<p class="text-neutral-300 text-sm">É altamente automatizável. Tempo gasto em hipotetizar é humano. Resultado: analyst libera 60% pra trabalho criativo + estratégico. Mesma headcount, output 2x.</p></div></section>
 
-<section id="topico-5" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">ê°Å¸âÂ¬ Atendimento e CX</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Caso Klarna: agente IA atende 2/3 das interaêÂ§êÂµes de CS, escala pra humano em complexo. <strong class="text-teal-400">USD 40M economizados/ano, NPS estêÂ¡vel</strong>.</p>
-<div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-teal-400 mb-3">Arquitetura têÂ­pica</h3>
+<section id="topico-5" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">💬 Atendimento e CX</h2></div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Caso Klarna: agente IA atende 2/3 das interações de CS, escala pra humano em complexo. <strong class="text-teal-400">USD 40M economizados/ano, NPS estável</strong>.</p>
+<div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-teal-400 mb-3">Arquitetura típica</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>ê¢â¬Â¢ Tier 1: agente IA (consulta bêÂ¡sica, status, reset senha)</li>
-<li>ê¢â¬Â¢ Escalation automêÂ¡tica: agente detecta complexidade e roteia humano</li>
-<li>ê¢â¬Â¢ Humano tem contexto da conversa (nêÂ£o pergunta tudo de novo)</li>
-<li>ê¢â¬Â¢ NPS êÂ© mêÂ©trica de qualidade ê¢â¬â monitore semanalmente</li>
-<li>ê¢â¬Â¢ Marketing controla CX em muitas empresas ê¢â¬â decisêÂ£o sua</li>
+<li>• Tier 1: agente IA (consulta básica, status, reset senha)</li>
+<li>• Escalation automática: agente detecta complexidade e roteia humano</li>
+<li>• Humano tem contexto da conversa (não pergunta tudo de novo)</li>
+<li>• NPS é métrica de qualidade — monitore semanalmente</li>
+<li>• Marketing controla CX em muitas empresas — decisão sua</li>
 </ul></div></section>
 
-<section id="topico-6" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Armadilhas: AI slop e fadiga</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">ConteêÂºdo IA sem ediêÂ§êÂ£o = <strong class="text-teal-400">"AI slop"</strong>. Email IA sem personalizaêÂ§êÂ£o = fadiga. VêÂ­deo gerado = unheimlich. Cada uma queima marca silenciosamente.</p>
+<section id="topico-6" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">⚠️ Armadilhas: AI slop e fadiga</h2></div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Conteúdo IA sem edição = <strong class="text-teal-400">"AI slop"</strong>. Email IA sem personalização = fadiga. Vídeo gerado = unheimlich. Cada uma queima marca silenciosamente.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-red-400 mb-3">Onde IA mata marca</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>ê¢â¬Â¢ Texto sem voz da marca = igual a 1000 outros</li>
-<li>ê¢â¬Â¢ Email "olêÂ¡ [Nome]" com corpo idêÂªntico = fadiga rêÂ¡pida</li>
-<li>ê¢â¬Â¢ VêÂ­deo com avatar gerado = uncanny valley</li>
-<li>ê¢â¬Â¢ Imagem de stock-IA êÂ³bvia = sinal de empresa preguiêÂ§osa</li>
-<li>ê¢â¬Â¢ NêÂ£o êÂ© "se IA êÂ© boa". êâ° "como uso sem queimar reputaêÂ§êÂ£o".</li>
+<li>• Texto sem voz da marca = igual a 1000 outros</li>
+<li>• Email "olá [Nome]" com corpo idêntico = fadiga rápida</li>
+<li>• Vídeo com avatar gerado = uncanny valley</li>
+<li>• Imagem de stock-IA óbvia = sinal de empresa preguiçosa</li>
+<li>• Não é "se IA é boa". É "como uso sem queimar reputação".</li>
 </ul></div></section>
 
 <section class="mb-16"><div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
-<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Âª</span> Prompt ê¢â¬â auditoria de marketing AI-native</h3>
-<div class="bg-dark-900 rounded-lg p-4 mb-3 text-xs text-neutral-300 font-mono whitespace-pre-wrap">ê°Å¸â¡Â§ê°Å¸â¡Â· VocêÂª êÂ© consultor de marketing sêÂªnior. Vou descrever stack atual de marketing da empresa. Sua tarefa:
+<h3 class="text-lg font-semibold text-teal-400 mb-3 flex items-center"><span class="mr-2">🧪</span> Prompt — auditoria de marketing AI-native</h3>
+<div class="bg-dark-900 rounded-lg p-4 mb-3 text-xs text-neutral-300 font-mono whitespace-pre-wrap">🇧🇷 Você é consultor de marketing sênior. Vou descrever stack atual de marketing da empresa. Sua tarefa:
 
-1. Classifique maturidade IA em cada êÂ¡rea (conteêÂºdo / segmentaêÂ§êÂ£o / criativo / anêÂ¡lise / CX): bêÂ¡sica / intermediêÂ¡ria / avanêÂ§ada.
+1. Classifique maturidade IA em cada área (conteúdo / segmentação / criativo / análise / CX): básica / intermediária / avançada.
 2. Identifique 3 quick wins de IA com ROI &gt; 5x em 90 dias.
-3. Aponte 2 armadilhas de "AI slop" que provavelmente jêÂ¡ estêÂ£o acontecendo.
-4. Sugira mêÂ©trica baseline antes de iniciar (sempre antes).
+3. Aponte 2 armadilhas de "AI slop" que provavelmente já estão acontecendo.
+4. Sugira métrica baseline antes de iniciar (sempre antes).
 5. Estime custo e payback do roadmap proposto.
 
 Stack atual: [CMS, CRM, ESP, ferramentas atuais]
 Time: [tamanho do time de marketing, perfil]
-Volume: [conteêÂºdo/mêÂªs, contatos no CRM, atendimentos/mêÂªs]</div>
-<div class="bg-dark-900 rounded-lg p-4 text-xs text-neutral-300 font-mono whitespace-pre-wrap">ê°Å¸â¡Âºê°Å¸â¡Â¸ You are a senior marketing consultant. I'll describe the marketing stack. Your task:
+Volume: [conteúdo/mês, contatos no CRM, atendimentos/mês]</div>
+<div class="bg-dark-900 rounded-lg p-4 text-xs text-neutral-300 font-mono whitespace-pre-wrap">🇺🇸 You are a senior marketing consultant. I'll describe the marketing stack. Your task:
 
 1. Classify AI maturity in each area (content / segmentation / creative / analytics / CX): basic / intermediate / advanced.
 2. Identify 3 quick wins with &gt;5x ROI in 90 days.
@@ -121,24 +93,24 @@ Team: [marketing team size, profile]
 Volume: [content/month, CRM contacts, support tickets/month]</div></div></section>
 
 <section class="mb-12"><div class="bg-gradient-to-br from-teal-900/40 via-dark-800 to-dark-800 rounded-xl border border-teal-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Resumo do MêÂ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎯</span> Resumo do Módulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong>Pipeline editorial humano-IA-humano</strong><span class="text-neutral-400"> ê¢â¬â 5-10x output sem virar spam.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong>SegmentaêÂ§êÂ£o dinêÂ¢mica &gt; persona</strong><span class="text-neutral-400"> ê¢â¬â micro-segmentos em tempo real.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong>Guard-rail de marca obrigatêÂ³rio</strong><span class="text-neutral-400"> ê¢â¬â sem ele, criativo IA queima marca.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong>Narrative analytics libera analyst</strong><span class="text-neutral-400"> ê¢â¬â "explicar dado" êÂ© automatizêÂ¡vel.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong>Agente CX tier 1 + escalaêÂ§êÂ£o humana</strong><span class="text-neutral-400"> ê¢â¬â modelo Klarna replicêÂ¡vel.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong>"AI slop" mata reputaêÂ§êÂ£o silenciosa</strong><span class="text-neutral-400"> ê¢â¬â pergunta certa êÂ© "como uso sem queimar".</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong>Pipeline editorial humano-IA-humano</strong><span class="text-neutral-400"> — 5-10x output sem virar spam.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong>Segmentação dinâmica &gt; persona</strong><span class="text-neutral-400"> — micro-segmentos em tempo real.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong>Guard-rail de marca obrigatório</strong><span class="text-neutral-400"> — sem ele, criativo IA queima marca.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong>Narrative analytics libera analyst</strong><span class="text-neutral-400"> — "explicar dado" é automatizável.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong>Agente CX tier 1 + escalação humana</strong><span class="text-neutral-400"> — modelo Klarna replicável.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong>"AI slop" mata reputação silenciosa</strong><span class="text-neutral-400"> — pergunta certa é "como uso sem queimar".</span></div></div>
 </div>
-<div class="bg-dark-800/50 rounded-lg p-4 mb-8"><h3 class="font-semibold text-teal-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3><p class="text-neutral-300">5.2 ê¢â¬â FinanêÂ§as AI-native</p></div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8"><h3 class="font-semibold text-teal-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">5.2 — Finanças AI-native</p></div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para Trilha</a>
-<a href="modulo-5-2.html" class="flex-1 text-center px-6 py-3 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-500 transition-colors">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
+<a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Voltar para Trilha</a>
+<a href="modulo-5-2.html" class="flex-1 text-center px-6 py-3 bg-teal-600 text-white rounded-lg font-semibold hover:bg-teal-500 transition-colors">Próximo Módulo →</a>
 </div></div></section>
 
 </main>
 
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>CAIO 2030 ê¢â¬â Chief AI Officer êÂ· <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>CAIO 2030 — Chief AI Officer · <a href="https://linnoff88-dev.github.io/arckhe-caio" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a></p></div></footer>
 
 <script>const t=document.getElementById('theme-toggle'),d=document.getElementById('theme-toggle-dark-icon'),l=document.getElementById('theme-toggle-light-icon'),h=document.documentElement;if(localStorage.getItem('theme')==='light'){h.classList.remove('dark');d.classList.remove('hidden')}else{l.classList.remove('hidden')}t.addEventListener('click',()=>{d.classList.toggle('hidden');l.classList.toggle('hidden');h.classList.toggle('dark');localStorage.setItem('theme',h.classList.contains('dark')?'dark':'light')});</script>
 </body></html>
