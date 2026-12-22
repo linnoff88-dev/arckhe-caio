@@ -1,22 +1,22 @@
-[![arckhe-caio — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-caio/)
-
 # arckhe-caio — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-caio](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-caio/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-caio/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-caio/](https://linnoff88-dev.github.io/arckhe-caio/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
+- `curso`
+- `index.html`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-caio/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-caio)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-caio](https://github.com/linnoff88-dev/arckhe-caio)
+ARCKHÉ AI · [arckhe-caio](https://github.com/linnoff88-dev/arckhe-caio)
